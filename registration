@@ -12,7 +12,7 @@
 
     <script>
         function showMessage() {
-            alert("Hello! Welcome to HTML.");
+            alert("Hello! Welcome to Amulya Store.");
         }
     </script>
 
